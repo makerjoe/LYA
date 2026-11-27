@@ -1,2 +1,2 @@
 # LYA
-Chat
+Chat AI
